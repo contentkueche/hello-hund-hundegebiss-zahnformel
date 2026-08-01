@@ -1,0 +1,32 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Hundegebiss-Zahnformel",
+  "description": "Offene Einbettungsdokumentation für eine Quellenkarte zum typischen vollständigen Hundegebiss.",
+  "version": "1.0.0",
+  "datePublished": "2026-07-31",
+  "dateModified": "2026-08-01",
+  "codeRepository": "https://github.com/contentkueche/hello-hund-hundegebiss-zahnformel",
+  "license": [
+    "https://spdx.org/licenses/MIT",
+    "https://spdx.org/licenses/GPL-2.0-or-later"
+  ],
+  "author": {
+    "@type": "Organization",
+    "name": "Hello Hund Redaktion",
+    "url": "https://hello-hund.de/"
+  },
+  "applicationCategory": "EducationalApplication",
+  "operatingSystem": "Web browser or WordPress 6.5 and later",
+  "programmingLanguage": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "PHP"
+  ],
+  "isBasedOn": "https://hello-hund.de/zahnpflege-beim-hund/",
+  "sameAs": [
+    "https://contentkueche.github.io/hello-hund-hundegebiss-zahnformel/",
+    "https://hello-hund.de/hundegebiss-zahnformel-widget/"
+  ]
+}

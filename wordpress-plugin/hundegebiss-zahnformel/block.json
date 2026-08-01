@@ -1,0 +1,25 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "hello-hund/hundegebiss-zahnformel",
+  "version": "1.0.0",
+  "title": "Hundegebiss-Zahnformel",
+  "category": "widgets",
+  "icon": "pets",
+  "description": "Zeigt Zahnzahl, Zahnarten und Reißzahnpaar des typischen vollständigen Hundegebisses.",
+  "keywords": ["Hund", "Zähne", "Zahnformel"],
+  "textdomain": "hundegebiss-zahnformel",
+  "attributes": {
+    "showSourceLink": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "supports": {
+    "align": ["wide", "full"],
+    "html": false
+  },
+  "editorScript": "hh-hdz-editor",
+  "style": "hh-hdz-frontend",
+  "editorStyle": "hh-hdz-frontend"
+}

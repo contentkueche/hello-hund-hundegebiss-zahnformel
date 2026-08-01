@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <link rel="canonical" href="https://hello-hund.de/zahnpflege-beim-hund/">
+  <title>Hundegebiss in Zahlen – Hello Hund</title>
+  <style>
+    :root {
+      --paper: #f4f0e8;
+      --white: #fffdf8;
+      --ink: #102119;
+      --green: #174c3f;
+      --wine: #89364d;
+      --gold: #c79b34;
+      --mist: #e6eee9;
+      --line: #c8c5bb;
+      --muted: #56635d;
+    }
+    * { box-sizing: border-box; }
+    html,
+    body {
+      min-width: 0;
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    body { padding: 18px; }
+    .hhdw {
+      width: min(100%, 820px);
+      margin: 0 auto;
+      border-top: 4px solid var(--gold);
+    }
+    .hhdw-mast {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 13px 0 12px;
+      border-bottom: 1px solid var(--line);
+    }
+    .hhdw-brand {
+      color: var(--green);
+      font-weight: 850;
+    }
+    .hhdw-note {
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 760;
+      text-align: right;
+    }
+    h1 {
+      max-width: 720px;
+      margin: 22px 0 8px;
+      font-size: clamp(32px, 6vw, 50px);
+      font-weight: 880;
+      line-height: 1.03;
+      letter-spacing: -.02em;
+    }
+    .hhdw-intro {
+      max-width: 720px;
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 17px;
+      line-height: 1.5;
+    }
+    .hhdw-totals {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border: 1px solid var(--line);
+      background: var(--white);
+    }
+    .hhdw-total { padding: 22px 24px; }
+    .hhdw-total + .hhdw-total {
+      border-left: 1px solid var(--line);
+      background: var(--mist);
+    }
+    .hhdw-total__label {
+      display: block;
+      color: var(--wine);
+      font-size: 12px;
+      font-weight: 850;
+      text-transform: uppercase;
+    }
+    .hhdw-total strong {
+      display: block;
+      margin: 4px 0;
+      color: var(--green);
+      font-size: 52px;
+      line-height: 1;
+    }
+    .hhdw-total p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.4;
+    }
+    .hhdw-formula {
+      margin-top: 15px;
+      border: 1px solid var(--line);
+      background: var(--white);
+    }
+    .hhdw-formula h2 {
+      margin: 0;
+      padding: 17px 20px 12px;
+      font-size: 20px;
+      line-height: 1.2;
+    }
+    .hhdw-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--line);
+    }
+    .hhdw-tooth {
+      padding: 15px 12px;
+      text-align: center;
+    }
+    .hhdw-tooth + .hhdw-tooth { border-left: 1px solid var(--line); }
+    .hhdw-tooth strong {
+      display: block;
+      color: var(--green);
+      font-size: 28px;
+      line-height: 1;
+    }
+    .hhdw-tooth span {
+      display: block;
+      margin-top: 5px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 740;
+    }
+    .hhdw-detail {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 18px;
+      margin-top: 15px;
+      padding: 18px 20px;
+      border-left: 4px solid var(--wine);
+      background: #f2e7ea;
+    }
+    .hhdw-detail strong {
+      font-size: 14px;
+      line-height: 1.35;
+    }
+    .hhdw-detail p {
+      margin: 0;
+      color: #594b50;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 13px;
+      line-height: 1.48;
+    }
+    .hhdw-formula-note {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.48;
+    }
+    .hhdw-footer {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 18px;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+      font-size: 12px;
+    }
+    .hhdw-footer a {
+      color: var(--green);
+      font-weight: 820;
+      text-underline-offset: 3px;
+    }
+    .hhdw-footer span {
+      max-width: 365px;
+      color: var(--muted);
+      text-align: right;
+    }
+    a:focus {
+      outline: 3px solid #e1bd63;
+      outline-offset: 2px;
+    }
+    @media (max-width: 620px) {
+      .hhdw-totals { grid-template-columns: 1fr; }
+      .hhdw-total + .hhdw-total {
+        border-top: 1px solid var(--line);
+        border-left: 0;
+      }
+      .hhdw-detail {
+        grid-template-columns: 1fr;
+        gap: 7px;
+      }
+    }
+    @media (max-width: 480px) {
+      body { padding: 13px; }
+      .hhdw-mast {
+        align-items: flex-start;
+        padding-top: 10px;
+      }
+      h1 {
+        margin-top: 18px;
+        font-size: 34px;
+      }
+      .hhdw-intro { font-size: 15px; }
+      .hhdw-total { padding: 18px 16px; }
+      .hhdw-total strong { font-size: 44px; }
+      .hhdw-grid { grid-template-columns: 1fr 1fr; }
+      .hhdw-tooth:nth-child(3) {
+        border-top: 1px solid var(--line);
+        border-left: 0;
+      }
+      .hhdw-tooth:nth-child(4) { border-top: 1px solid var(--line); }
+      .hhdw-detail { padding: 15px; }
+      .hhdw-footer { display: block; }
+      .hhdw-footer span {
+        display: block;
+        max-width: none;
+        margin-top: 7px;
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="hhdw" id="hh-dentition-widget" data-hh-dentition-widget-version="1.0.0">
+    <header class="hhdw-mast">
+      <span class="hhdw-brand">Hello Hund</span>
+      <span class="hhdw-note">Werbefreie Quellenkarte</span>
+    </header>
+    <h1>Hundegebiss in Zahlen</h1>
+    <p class="hhdw-intro">Die typische vollständige Zahnformel eines Hundes – kompakt für Ratgeber, Vereinsseiten und Tiergesundheitsinformationen.</p>
+    <section class="hhdw-totals" aria-label="Zahnzahl beim erwachsenen Hund und beim Welpen">
+      <article class="hhdw-total">
+        <span class="hhdw-total__label">Bleibendes Gebiss</span>
+        <strong>42 Zähne</strong>
+        <p>20 im Oberkiefer · 22 im Unterkiefer</p>
+      </article>
+      <article class="hhdw-total">
+        <span class="hhdw-total__label">Milchgebiss</span>
+        <strong>28 Zähne</strong>
+        <p>14 im Oberkiefer · 14 im Unterkiefer</p>
+      </article>
+    </section>
+    <section class="hhdw-formula" aria-labelledby="hhdw-formula-title">
+      <h2 id="hhdw-formula-title">So verteilen sich die 42 bleibenden Zähne</h2>
+      <div class="hhdw-grid">
+        <div class="hhdw-tooth"><strong>12</strong><span>Schneidezähne</span></div>
+        <div class="hhdw-tooth"><strong>4</strong><span>Fangzähne</span></div>
+        <div class="hhdw-tooth"><strong>16</strong><span>Prämolaren</span></div>
+        <div class="hhdw-tooth"><strong>10</strong><span>Molaren</span></div>
+      </div>
+    </section>
+    <section class="hhdw-detail">
+      <strong>Das Reißzahnpaar</strong>
+      <p>Der vierte Prämolar im Oberkiefer arbeitet mit dem ersten Molar im Unterkiefer zusammen. Diese konkrete Funktion ist aussagekräftiger als ein pauschaler Vergleich mit Löwen oder Tigern.</p>
+    </section>
+    <p class="hhdw-formula-note">Die Zahlen beschreiben das typische vollständige Gebiss. Fehlende, nicht durchgebrochene, doppelte oder beschädigte Zähne gehören tierärztlich beurteilt.</p>
+    <footer class="hhdw-footer">
+      <a href="https://hello-hund.de/zahnpflege-beim-hund/?utm_source=github_pages_widget&amp;utm_medium=embed&amp;utm_campaign=hundegebiss-zahnformel" target="_blank" rel="noopener">Zahnformel, Zahnwechsel und Quellen vollständig prüfen</a>
+      <span>Quellenstand Juli 2026. Keine Werbung, Produktlinks oder Datenerfassung.</span>
+    </footer>
+  </main>
+  <script>
+  (function () {
+    "use strict";
+    var queued = false;
+    function sendHeight() {
+      queued = false;
+      if (window.parent === window) return;
+      window.parent.postMessage({
+        type: "hh-dentition-widget-height",
+        height: Math.ceil(document.body.getBoundingClientRect().height) + 2
+      }, "*");
+    }
+    function queueHeight() {
+      if (queued) return;
+      queued = true;
+      window.requestAnimationFrame(sendHeight);
+    }
+    window.addEventListener("load", queueHeight);
+    if (window.ResizeObserver) {
+      new ResizeObserver(queueHeight).observe(document.body);
+    }
+    queueHeight();
+    window.setTimeout(queueHeight, 120);
+    window.setTimeout(queueHeight, 600);
+  })();
+  </script>
+</body>
+</html>
